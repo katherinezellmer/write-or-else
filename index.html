@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Write or Else</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HOME VIEW -->
+  <div id="view-home" class="view active">
+    <h1>Write or Else</h1>
+    <p class="subtitle">Pick your poison.</p>
+    <div class="home-buttons">
+      <button id="btn-random" class="big-btn">I want to write something random!</button>
+      <button id="btn-custom" class="big-btn">I know what I want to write about!</button>
+    </div>
+    <button id="btn-manage-topics" class="link-btn">Manage my topics</button>
+  </div>
+
+  <!-- CUSTOM TOPIC INPUT VIEW -->
+  <div id="view-custom" class="view">
+    <h2>What are you writing about?</h2>
+    <input type="text" id="custom-topic-input" placeholder="Type your topic..." autofocus>
+    <button id="btn-start-custom" class="big-btn">Start Writing</button>
+    <button id="btn-back-custom" class="link-btn">&larr; Back</button>
+  </div>
+
+  <!-- TOPICS MANAGEMENT VIEW -->
+  <div id="view-topics" class="view">
+    <h2>My Blog Topics</h2>
+    <div class="topic-input-row">
+      <input type="text" id="new-topic-input" placeholder="Add a new topic...">
+      <button id="btn-add-topic" class="small-btn">Add</button>
+    </div>
+    <ul id="topics-list"></ul>
+    <p id="topics-empty" class="muted">No topics yet. Add some above!</p>
+    <button id="btn-back-topics" class="link-btn">&larr; Back</button>
+  </div>
+
+  <!-- WRITING VIEW -->
+  <div id="view-write" class="view">
+    <div id="write-header">
+      <div id="timer">25:00</div>
+      <div id="topic-display"></div>
+    </div>
+    <div id="yell-banner" class="hidden">WRITE! KEEP GOING! DON'T STOP!</div>
+    <textarea id="editor" placeholder="Start writing..."></textarea>
+    <div id="quit-confirm" class="hidden">
+      <p id="quit-shame"></p>
+      <div class="quit-buttons">
+        <button id="btn-keep-writing" class="big-btn">You're right, I'll keep writing</button>
+        <button id="btn-really-quit" class="link-btn">Quit anyway</button>
+      </div>
+    </div>
+    <div id="write-footer">
+      <span id="word-count">0 words</span>
+      <button id="btn-finish" class="link-btn">I'm done</button>
+    </div>
+  </div>
+
+  <!-- DONE VIEW -->
+  <div id="view-done" class="view">
+    <h2 id="done-heading">Nice work!</h2>
+    <p id="done-stats"></p>
+    <div id="done-text"></div>
+    <div class="home-buttons">
+      <button id="btn-copy" class="big-btn">Copy to clipboard</button>
+      <button id="btn-email" class="big-btn">Email draft to myself</button>
+      <button id="btn-home" class="big-btn">Back to home</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
